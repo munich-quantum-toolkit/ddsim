@@ -249,6 +249,8 @@ addopts = [
 ]
 filterwarnings = [
   "error",
+  # MQT Core uses its latest tested adapter for newer Qiskit versions
+  "default:Qiskit .* is newer than the newest tested version:UserWarning",
 ]
 log_level = "INFO"
 minversion = "9.0"
