@@ -86,7 +86,7 @@ To support this endeavor, please consider:
   requests
 - Citing the MQT in your publications (see [Cite This](#cite-this))
 - Citing our research in your publications (see
-  [References](https://mqt.readthedocs.io/projects/ddsim/en/stable/references.html))
+  [References](https://mqt.readthedocs.io/projects/ddsim/stable/references.html))
 - Using the MQT in research and teaching, and sharing feedback and use cases
 - Sponsoring us on GitHub: <https://github.com/sponsors/munich-quantum-toolkit>
 
@@ -136,7 +136,7 @@ MQT DDSIM can be installed on all major operating systems with all
 Building and running are continuously tested with
 [GitHub Actions](https://github.com/munich-quantum-toolkit/ddsim/actions/workflows/ci.yml).
 See the
-[installation guide](https://mqt.readthedocs.io/projects/ddsim/en/latest/installation.html)
+[installation guide](https://mqt.readthedocs.io/projects/ddsim/latest/installation.html)
 for installation and development setup.
 
 ## Cite This
