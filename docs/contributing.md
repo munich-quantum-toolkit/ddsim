@@ -445,7 +445,8 @@ Afterward, navigate to the
 [Releases page](https://github.com/munich-quantum-toolkit/ddsim/releases) on
 GitHub, edit the release draft if necessary, and publish the release.
 
-<!--- Links --->
+<!-- Links -->
+
 [nox]: <https://nox.thea.codes/en/stable/>
 [prek]: <https://prek.j178.dev>
 [ruff]: <https://docs.astral.sh/ruff/>
