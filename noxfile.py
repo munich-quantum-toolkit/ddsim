@@ -49,7 +49,7 @@ def minimums(session: nox.Session) -> None:
 @nox.session(python=PYTHON_VERSIONS, reuse_venv=True)
 def qiskit(session: nox.Session) -> None:
     """Test against Qiskit's main branch."""
-    mqt.nox.tests(session, extra_deps=["qiskit @ git+https://github.com/Qiskit/qiskit.git"])
+    mqt.nox.qiskit(session)
 
 
 @nox.session(python="3.14", reuse_venv=True)
