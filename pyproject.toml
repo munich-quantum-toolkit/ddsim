@@ -65,12 +65,11 @@ Discussions = "https://github.com/munich-quantum-toolkit/ddsim/discussions"
 [dependency-groups]
 dev = [
   { include-group = "test" },
-  "nox>=2025.11.12",
+  "mqt-nox~=1.0.2",
 ]
 test = [
   "pytest>=9.0.3",
   "pytest-cov>=7.1",
-  "pytest-sugar>=1.1.1",
   "pytest-xdist>=3.8",
 ]
 docs = [
@@ -269,7 +268,10 @@ disable_warnings = [
 core = "sysmon"
 
 [tool.coverage.report]
+precision = 1
 exclude_also = [
   '\.\.\.',
   "if TYPE_CHECKING:",
 ]
+skip_empty = true
+show_missing = true
