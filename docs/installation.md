@@ -71,7 +71,7 @@ python -m pip install mqt.ddsim
 Verify the installation:
 
 ```console
-python -c "import mqt.ddsim; print(mqt.ddsim.__version__)"
+python -c "from importlib.metadata import version; print(version('mqt.ddsim'))"
 ```
 
 This prints the installed package version.

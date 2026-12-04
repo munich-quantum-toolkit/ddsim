@@ -36,6 +36,8 @@ releases may include breaking changes.
 
 ### Removed
 
+- 🔥 Remove the attribute for querying the version of the Python package
+  ([#1091]) ([**@denialhaag**])
 - 🔥 Remove native simulator classes, the C++ library, and the interface based
   on MQT Core 3's `QuantumComputation`, including HSF, path, noise, and
   specialized algorithm simulators ([#1060]) ([**@burgholzer**])
@@ -245,6 +247,7 @@ _📚 Refer to the [GitHub Release Notes] for previous changelogs._
 
 <!-- PR links (sorted by PR number in descending order) -->
 
+[#1091]: https://github.com/munich-quantum-toolkit/ddsim/pull/1091
 [#1089]: https://github.com/munich-quantum-toolkit/ddsim/pull/1089
 [#1075]: https://github.com/munich-quantum-toolkit/ddsim/pull/1075
 [#1060]: https://github.com/munich-quantum-toolkit/ddsim/pull/1060
