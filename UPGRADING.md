@@ -68,6 +68,12 @@ same program, build, execution path, shot count, and worker configuration. The
 `result(timeout=...)` argument is no longer supported. If you need timed waits,
 use MQT Core's QDMI job API.
 
+### Python version queries
+
+This release removes the attribute for querying the version of the Python
+package, `mqt.ddsim.__version__`. Use `importlib.metadata.version("mqt-ddsim")`
+to query the installed version.
+
 ## [2.7.0]
 
 This release updates the minimum required `mqt-core` version to 3.11.0. Rebuild

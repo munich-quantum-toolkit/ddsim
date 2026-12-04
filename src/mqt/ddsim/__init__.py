@@ -8,10 +8,7 @@
 
 """A quantum circuit simulator based on decision diagrams powered by MQT Core."""
 
-from importlib.metadata import version
-
 from mqt.core.mlir import build_functionality, sample, simulate
 from mqt.core.plugins.qiskit import DDSIMBackend as SamplingSimulatorBackend
 
-__version__ = version("mqt-ddsim")
-__all__ = ["SamplingSimulatorBackend", "__version__", "build_functionality", "sample", "simulate"]
+__all__ = ["SamplingSimulatorBackend", "build_functionality", "sample", "simulate"]
