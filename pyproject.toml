@@ -213,7 +213,7 @@ separate_root_table = "\n\n"
 extend-ignore-re = [
   '"id": ".*",',
   "(?Rm)^.*(#|//)\\s*spellchecker:disable-line$",                      # ignore line
-  "(?s)(#|//)\\s*spellchecker:off.*?\\n\\s*(#|//)\\s*spellchecker:on" # ignore block
+  "(?s)(#|//)\\s*spellchecker:off.*?\\n\\s*(#|//)\\s*spellchecker:on", # ignore block
 ]
 extend-ignore-identifiers-re = [
   "BasicAer",
