@@ -101,7 +101,7 @@ nb_execution_raise_on_error = True
 class CDAStyle(UnsrtStyle):
     """Custom style for including PDF links."""
 
-    def format_url(self, _e: Entry) -> HRef:  # ruff:ignore[no-self-use]
+    def format_url(self, _e: Entry) -> HRef:  # ruff:ignore[unused-self]
         """Format URL field as a link to the PDF.
 
         Returns:
