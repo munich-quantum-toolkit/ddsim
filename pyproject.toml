@@ -199,7 +199,6 @@ git-only = [
   "CHANGELOG.md",
   "UPGRADING.md",
   "uv.lock",
-  "sitecustomize.py",
 ]
 
 
@@ -269,11 +268,11 @@ disable_warnings = [
   "no-sysmon",
 ]
 core = "sysmon"
+patch = [ "subprocess" ]
 
 [tool.coverage.report]
 precision = 1
 exclude_also = [
-  '\.\.\.',
   "if TYPE_CHECKING:",
 ]
 skip_empty = true
