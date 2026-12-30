@@ -25,7 +25,7 @@ jobs:
           private-key: ${{ secrets.APP_PRIVATE_KEY }}
           permission-contents: write # Needed to push the templating branch
           permission-pull-requests: write # Needed to open the templating pull request
-      - uses: munich-quantum-toolkit/templates@13449c1b349bd940ae04b28c84c5774e2b385446 # v1.8.1
+      - uses: munich-quantum-toolkit/templates@c3fb2c6d2f0a38d49ca60ac718085c0d35746a11 # v1.8.2
         with:
           token: ${{ steps.create-token.outputs.token || github.token }}
           name: DDSIM
