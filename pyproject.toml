@@ -13,7 +13,7 @@ requires = [ "uv-build>=0.14,<0.15" ]
 
 [project]
 name = "mqt-ddsim"
-version = "3.0.0.dev0"
+version = "3.0.0"
 import-names = [ "mqt.ddsim" ]
 import-namespaces = [ "mqt" ]
 description = "A quantum circuit simulator based on decision diagrams powered by MQT Core"
