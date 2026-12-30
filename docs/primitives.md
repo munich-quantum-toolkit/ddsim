@@ -63,10 +63,9 @@ exact = DDEstimator().run([(circuit, "Z", angles)]).result()[0]
 
 ### Sampled estimator
 
-`backend.estimator()` returns Qiskit's `BackendEstimatorV2`. It requires
-positive precision and supports a broader class of circuits, including resets
-and classical feedback. It groups commuting observables and obtains expectations
-from measurement shots.
+`backend.estimator()` estimates expectation values from measurement shots. It
+requires a finite, positive precision and supports resets and classical
+feedback. By default, it groups observables that commute qubit by qubit.
 
 ```{code-cell} python
 sampled = backend.estimator(default_precision=0.05, seed_simulator=71).run(

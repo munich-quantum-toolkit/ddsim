@@ -1406,27 +1406,30 @@ wheels = [
 
 [[package]]
 name = "mqt-core"
-version = "4.2.1"
+version = "4.3.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "nanobind-backend" },
+    { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/b6/10/a35dc7df7392365071e8f19584707128dd9646063728a5abb6a9ab4177f6/mqt_core-4.2.1.tar.gz", hash = "sha256:6627cc7b9abfa2f9a4e8e11b879e6abc3066fa8e7adb4c9560132bede56a8f5d", size = 2242637, upload-time = "2026-11-15T06:15:34.263Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/fe/37/a9f9e1b9d57a62578f45a7807a22bce68eed969e48006e17cc2afbdd3e62/mqt_core-4.3.0.tar.gz", hash = "sha256:f905ee34be2cd42b3b322f3e31e5f1be434cd325091c045d7af4038eab2e5b0d", size = 2751709, upload-time = "2026-12-22T19:46:31.418Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/d4/a0/708df4b0b6cb56c500d9b2c4f25fd3d4bef65c170d2c3feb875958164a03/mqt_core-4.2.1-cp311-abi3-macosx_13_0_arm64.whl", hash = "sha256:d28f2291b412651566ade2ad22d7733629201de43bd9f893652e77d51b2b1b5f", size = 37222309, upload-time = "2026-11-15T06:15:05.785Z" },
-    { url = "https://files.pythonhosted.org/packages/d9/dd/19d140e4643686342221cc8e173af756c9ab8a37a1222c2e9692d850062b/mqt_core-4.2.1-cp311-abi3-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:a531f35c9c8c4b0365ac7b73de318f32d223aeabd6632cd17d65c10b63478e47", size = 38925530, upload-time = "2026-11-15T06:15:08.759Z" },
-    { url = "https://files.pythonhosted.org/packages/31/06/32c3c360acd934f977e7dad1edf4882956f7ed6bb0e3bad3e4d18d6db13d/mqt_core-4.2.1-cp311-abi3-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:0bcea80b54c3622c1783feb949c0b8009e1ca6b165fbac7098eae477891c31b7", size = 41133539, upload-time = "2026-11-15T06:15:11.704Z" },
-    { url = "https://files.pythonhosted.org/packages/a3/14/35e3f50a0964bbf0ff6026c3abfb3087e27dcf21f9f007eca206648f70e5/mqt_core-4.2.1-cp311-abi3-win_amd64.whl", hash = "sha256:c8d00975c167c9ed83b1e493c55f45153c97b3727882f4e85a28113ed65f479d", size = 32000789, upload-time = "2026-11-15T06:15:14.42Z" },
-    { url = "https://files.pythonhosted.org/packages/ae/16/879123d2c7c7602ee699a2c42438fbf2c862b7946e2fe2205d96ba147e54/mqt_core-4.2.1-cp311-abi3-win_arm64.whl", hash = "sha256:8126df1975d39e1a3252420991cf49ce4cc9a893a46ee19d0196f7c4e0032dd8", size = 30254011, upload-time = "2026-11-15T06:15:17.609Z" },
-    { url = "https://files.pythonhosted.org/packages/92/02/61323f0047f2b76f8eee6ac438bfc5cae9f648f87ee27df98eb68969a1f4/mqt_core-4.2.1-cp315-abi3t-macosx_13_0_arm64.whl", hash = "sha256:e1acfaf8d606b5760a850ad7f6cce27cb0f7b71665b9df9999f0e8f5764649c5", size = 37219824, upload-time = "2026-11-15T06:15:20.646Z" },
-    { url = "https://files.pythonhosted.org/packages/b1/5e/5a810e5e9fb669160cbc09bcc92be14a8bc95c15b181a02f9680b91c2e12/mqt_core-4.2.1-cp315-abi3t-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:a74bf8295eafac17420c2ba665ec4fb3a30095aef47af37209e805f4e0de2ead", size = 38923244, upload-time = "2026-11-15T06:15:23.526Z" },
-    { url = "https://files.pythonhosted.org/packages/3e/ed/64aa5f93f6fecbebabe751cb8af5cc22ed95dbba98f5794368e4c1b8308d/mqt_core-4.2.1-cp315-abi3t-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:0f88ffd18f2a802995e781c1ad6c35410bbb66e6540207c4bed8e39cbd53e37d", size = 41132571, upload-time = "2026-11-15T06:15:26.23Z" },
-    { url = "https://files.pythonhosted.org/packages/23/ee/7f7e0f6818b5fef4a33d85186e5ee536304a574de32d6c71b3c1b1b022c1/mqt_core-4.2.1-cp315-abi3t-win_amd64.whl", hash = "sha256:2631c7ba73961d5896ebc950a19d85e9bc922022999f8cbb54a8eca9f6ed30df", size = 32725937, upload-time = "2026-11-15T06:15:29.361Z" },
-    { url = "https://files.pythonhosted.org/packages/82/ec/303a28d8728897420f6f1d6fd2e376137036ef65629c70d794938a2447f6/mqt_core-4.2.1-cp315-abi3t-win_arm64.whl", hash = "sha256:1af6bd83bd3467d164fefbb9505e5f511d75b020d0786c1b19928cc78b0d5d4a", size = 31288920, upload-time = "2026-11-15T06:15:31.881Z" },
+    { url = "https://files.pythonhosted.org/packages/c6/73/f8aae8c1ed41be3ee8c51bc990db56d00b4f79c5644f136798dad9af2c85/mqt_core-4.3.0-cp311-abi3-macosx_13_0_arm64.whl", hash = "sha256:86c62f4a34b8ae8513e6cc2572abea7e6e5124f4537586fb760efd6513b1737c", size = 29129887, upload-time = "2026-12-22T19:45:51.243Z" },
+    { url = "https://files.pythonhosted.org/packages/4d/dc/71e6428150f3cf83e7bceb2672748ab42c749f844ed18299a1a3a4016d33/mqt_core-4.3.0-cp311-abi3-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:a00b73171ae141d60e09994787972e49c001868d84f405e7a1c1fcbd16301831", size = 31166934, upload-time = "2026-12-22T19:45:54.983Z" },
+    { url = "https://files.pythonhosted.org/packages/ef/61/cddb6ac65b3c8c2c69ac657d798c6380e49e16769348ef24f924f53e13bd/mqt_core-4.3.0-cp311-abi3-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:eb966b2a39ab8b7cc7fec43c6132c3d273f63966b781270eeed7c091ecdcdabc", size = 32237620, upload-time = "2026-12-22T19:45:59.041Z" },
+    { url = "https://files.pythonhosted.org/packages/c3/3d/8feb4e86919c6286646f5642320d7fd35e8533bcacaceb251371f024e2f4/mqt_core-4.3.0-cp311-abi3-win_amd64.whl", hash = "sha256:6d26552d6658dc735de651c54467f3cb17c676efb4d2019399d133f3c79a0387", size = 31934389, upload-time = "2026-12-22T19:46:02.911Z" },
+    { url = "https://files.pythonhosted.org/packages/69/83/045546b757a0cdcebc609c26792c6136c954cc6d31c635be720df135b998/mqt_core-4.3.0-cp311-abi3-win_arm64.whl", hash = "sha256:742c47c8e99bd1c0faf66b4cf7f38a3978ba2c53f0491d2172ac87aa338f2925", size = 29847837, upload-time = "2026-12-22T19:46:06.907Z" },
+    { url = "https://files.pythonhosted.org/packages/91/a6/d8863506c3450527ed82870b940fc1f93470139cbef73ce64719f12f805f/mqt_core-4.3.0-cp315-abi3t-macosx_13_0_arm64.whl", hash = "sha256:fcaa0c407fcc8021d3dc5ac9ce8b4427d758e525d110b50b1c78e2028a40f417", size = 29128415, upload-time = "2026-12-22T19:46:10.745Z" },
+    { url = "https://files.pythonhosted.org/packages/58/18/34baf5a8bcaab503d7977fec17f55b610d3e361c0c6e2a53ce4f6e321447/mqt_core-4.3.0-cp315-abi3t-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:999d84897985e0a4070abec68ace4318c6a095ced2ed98b6a4cbd0dd2ded1301", size = 31166334, upload-time = "2026-12-22T19:46:14.922Z" },
+    { url = "https://files.pythonhosted.org/packages/d0/c6/1d79d8f696d1a31bf2e264ecd64b7a0a43905208f8b3b267fbf46caaa6da/mqt_core-4.3.0-cp315-abi3t-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:b5de6771c93e948bde8d6899c22ec514221f62979dfadbeadf5bc0a2064e8ffe", size = 32237586, upload-time = "2026-12-22T19:46:19.876Z" },
+    { url = "https://files.pythonhosted.org/packages/44/6a/012f1820052d2f5ce89e5fe5cd37d720cc53b8c033fb9d760c0dc8e835fd/mqt_core-4.3.0-cp315-abi3t-win_amd64.whl", hash = "sha256:ab5524afd772b9cda95fc68ede729b8091dd353e9c90542b04458d653a60cd54", size = 32609599, upload-time = "2026-12-22T19:46:24.443Z" },
+    { url = "https://files.pythonhosted.org/packages/1d/93/7ef110337bc557efc3a86bb0622a121055c703a8a8b21c37a264a40771e0/mqt_core-4.3.0-cp315-abi3t-win_arm64.whl", hash = "sha256:fb28d88cc5784fb4c5b04133ed3651cae79e2dff4015a782dae24a70f0e33cd7", size = 30910499, upload-time = "2026-12-22T19:46:28.782Z" },
 ]
 
 [package.optional-dependencies]
 qiskit = [
+    { name = "numpy", version = "2.4.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12'" },
+    { name = "numpy", version = "2.5.5", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
     { name = "qiskit" },
 ]
 
@@ -1468,7 +1471,7 @@ docs = ">=3.14"
 
 [package.metadata]
 requires-dist = [
-    { name = "mqt-core", extras = ["qiskit"], specifier = ">=4.2.1,<5" },
+    { name = "mqt-core", extras = ["qiskit"], specifier = "~=4.3.0" },
     { name = "qiskit", specifier = ">=2.5,<3" },
 ]
 

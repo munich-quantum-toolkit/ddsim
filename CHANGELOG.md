@@ -18,10 +18,12 @@ releases may include breaking changes.
 
 ### Changed
 
+- ⬆️ Update to MQT Core 4.3 and limit automatic updates to patch releases
+  ([#1119]) ([**@denialhaag**])
 - ⬆️ Update [munich-quantum-toolkit/workflows] to `v3.0.0` ([#1089])
   ([**@denialhaag**])
-- ♻️ Delegate simulation to MQT Core 4.2.1 and publish a pure Python package
-  ([#1060]) ([**@burgholzer**])
+- ♻️ Delegate simulation to MQT Core and publish a pure Python package ([#1060])
+  ([**@burgholzer**])
 - ♻️ Replace `DDSIMProvider` and Qiskit sampling backends with
   `SamplingSimulatorBackend`, an alias for MQT Core's `DDSIMBackend` that
   requires explicit measurements ([#1060]) ([**@burgholzer**])
@@ -247,6 +249,7 @@ _📚 Refer to the [GitHub Release Notes] for previous changelogs._
 
 <!-- PR links (sorted by PR number in descending order) -->
 
+[#1119]: https://github.com/munich-quantum-toolkit/ddsim/pull/1119
 [#1091]: https://github.com/munich-quantum-toolkit/ddsim/pull/1091
 [#1089]: https://github.com/munich-quantum-toolkit/ddsim/pull/1089
 [#1075]: https://github.com/munich-quantum-toolkit/ddsim/pull/1075
