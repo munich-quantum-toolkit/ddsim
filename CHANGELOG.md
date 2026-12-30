@@ -24,8 +24,8 @@ _If you are upgrading: please see [`UPGRADING.md`](UPGRADING.md#300)._
 
 - ⬆️ Update [munich-quantum-toolkit/workflows] to `v3.0.0` ([#1089])
   ([**@denialhaag**])
-- ♻️ Delegate simulation to MQT Core and publish a pure Python package ([#1060],
-  [#1119]) ([**@burgholzer**], [**@denialhaag**])
+- ♻️ Delegate simulation to MQT Core 4 and publish a pure Python package
+  ([#1060], [#1119]) ([**@burgholzer**], [**@denialhaag**])
 - ♻️ Replace `DDSIMProvider` and Qiskit sampling backends with
   `SamplingSimulatorBackend`, an alias for MQT Core's `DDSIMBackend` that
   requires explicit measurements ([#1060]) ([**@burgholzer**])
