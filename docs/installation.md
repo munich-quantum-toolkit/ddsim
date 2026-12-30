@@ -8,30 +8,31 @@ MQT DDSIM is a Python package available on
 operating systems with all
 [officially supported Python versions](https://devguide.python.org/versions/).
 
+(uv-recommendation)=
 :::::{tip}
-:name: uv-recommendation
 
-We recommend using [{code}`uv`][uv]. It is a fast Python package and project
-manager by [Astral](https://astral.sh/) (creators of [{code}`ruff`][ruff]). It
-can replace {code}`pip` and {code}`virtualenv`, automatically manages virtual
-environments, installs packages, and can install Python itself. It is
-significantly faster than {code}`pip`.
+We recommend [uv][uv], a Python package and project manager from
+[Astral](https://astral.sh/), the creators of [Ruff][ruff]. You can use uv to
+install Python, manage virtual environments and install packages.
 
-If you do not have {code}`uv` installed, install it with:
+If you do not have uv, run the installer for your platform:
 
 ::::{tab-set}
+:sync-group: platform
 
 :::{tab-item} Linux and macOS
+:sync: unix
 
-```console
+```sh
 curl -LsSf https://astral.sh/uv/install.sh | sh
 ```
 
 :::
 
 :::{tab-item} Windows (PowerShell)
+:sync: windows
 
-```console
+```powershell
 powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
 ```
 
@@ -43,15 +44,94 @@ See the [uv documentation][uv] for more information.
 
 :::::
 
-Install the package in an active Python virtual environment.
+(virtual-environment)=
+
+## Set Up a Virtual Environment
+
+If you already have an active virtual environment, skip to
+{ref}`install-package`. Otherwise, create and activate a virtual environment in
+your project directory:
+
+::::::{tab-set}
+:sync-group: installer
+
+:::::{tab-item} uv _(recommended)_
+:sync: uv
+
+::::{tab-set}
+:sync-group: platform
+
+:::{tab-item} Linux and macOS
+:sync: unix
+
+```bash
+uv venv
+source .venv/bin/activate
+```
+
+:::
+
+:::{tab-item} Windows (PowerShell)
+:sync: windows
+
+```powershell
+uv venv
+.\.venv\Scripts\Activate.ps1
+```
+
+:::
+
+::::
+
+:::::
+
+:::::{tab-item} {code}`pip`
+:sync: pip
+
+::::{tab-set}
+:sync-group: platform
+
+:::{tab-item} Linux and macOS
+:sync: unix
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+```
+
+:::
+
+:::{tab-item} Windows (PowerShell)
+:sync: windows
+
+```powershell
+py -m venv .venv
+.\.venv\Scripts\Activate.ps1
+```
+
+:::
+
+::::
+
+:::::
+
+::::::
+
+In each new terminal, run only the second command to reactivate the environment.
+
+(install-package)=
+
+## Install MQT DDSIM
+
+Run the install command in the active environment:
 
 ::::{tab-set}
 :sync-group: installer
 
-:::{tab-item} {code}`uv` _(recommended)_
+:::{tab-item} uv _(recommended)_
 :sync: uv
 
-```console
+```sh
 uv pip install mqt.ddsim
 ```
 
@@ -60,7 +140,7 @@ uv pip install mqt.ddsim
 :::{tab-item} {code}`pip`
 :sync: pip
 
-```console
+```sh
 python -m pip install mqt.ddsim
 ```
 
@@ -68,13 +148,11 @@ python -m pip install mqt.ddsim
 
 ::::
 
-Verify the installation:
+Verify the installation by printing the installed version:
 
-```console
+```sh
 python -c "from importlib.metadata import version; print(version('mqt.ddsim'))"
 ```
-
-This prints the installed package version.
 
 ## Integrating MQT DDSIM into Your Project
 
@@ -84,9 +162,9 @@ installed when your project is installed.
 
 ::::{tab-set}
 
-:::{tab-item} {code}`uv` _(recommended)_
+:::{tab-item} uv _(recommended)_
 
-```console
+```sh
 uv add mqt.ddsim
 ```
 
@@ -137,9 +215,9 @@ guidelines and workflows, see {doc}`contributing`.
    [munich-quantum-toolkit/ddsim](https://github.com/munich-quantum-toolkit/ddsim)
    repository, fork the repository on GitHub (see
    <https://docs.github.com/en/get-started/quickstart/fork-a-repo>) and clone
-   your fork locally.
+   your fork locally:
 
-   ```console
+   ```sh
    git clone git@github.com:your_name_here/ddsim.git mqt-ddsim
    ```
 
@@ -149,9 +227,9 @@ guidelines and workflows, see {doc}`contributing`.
 
    If you have write access to the
    [munich-quantum-toolkit/ddsim](https://github.com/munich-quantum-toolkit/ddsim)
-   repository, clone the repository locally.
+   repository, clone the repository locally:
 
-   ```console
+   ```sh
    git clone git@github.com:munich-quantum-toolkit/ddsim.git mqt-ddsim
    ```
 
@@ -161,13 +239,13 @@ guidelines and workflows, see {doc}`contributing`.
 
 2. Change into the project directory:
 
-   ```console
+   ```sh
    cd mqt-ddsim
    ```
 
 3. Create a branch for local development:
 
-   ```console
+   ```sh
    git checkout -b name-of-your-bugfix-or-feature
    ```
 
@@ -175,22 +253,16 @@ guidelines and workflows, see {doc}`contributing`.
 
 4. Install the project and its development dependencies:
 
-   We highly recommend using modern, fast tooling for the development workflow.
-   We recommend using [{code}`uv`][uv]. If you don't have {code}`uv`, follow the
-   installation instructions in the recommendation above (see
-   {ref}`tip above <uv-recommendation>`). See the [uv documentation][uv] for
-   more information.
-
    ::::{tab-set}
    :sync-group: installer
 
-   :::{tab-item} {code}`uv` _(recommended)_
+   :::{tab-item} uv _(recommended)_
    :sync: uv
 
-   Install the project (including development dependencies) with
-   [{code}`uv`][uv]:
+   If you need to install uv, follow the
+   {ref}`instructions above <uv-recommendation>`. Then run:
 
-   ```console
+   ```sh
    uv sync
    ```
 
@@ -199,13 +271,11 @@ guidelines and workflows, see {doc}`contributing`.
    :::{tab-item} {code}`pip`
    :sync: pip
 
-   If you really don't want to use [{code}`uv`][uv], you can install the project
-   and the development dependencies into a virtual environment using
-   {code}`pip`.
+   {ref}`Create and activate a virtual environment <virtual-environment>` in the
+   project directory using the {code}`pip` instructions. Then install the
+   project and its development dependencies:
 
-   ```console
-   python -m venv .venv
-   source ./.venv/bin/activate
+   ```sh
    python -m pip install -U pip
    python -m pip install -e . --group dev
    ```
@@ -216,22 +286,20 @@ guidelines and workflows, see {doc}`contributing`.
 
 5. Install pre-commit hooks to ensure code quality:
 
-   The project uses pre-commit hooks for running linters and formatting tools on
-   each commit. These checks can be run manually via [{code}`nox`][nox], by
-   running:
+   To run the linters and formatters manually, use [Nox][nox]:
 
-   ```console
+   ```sh
    uvx nox -s lint
    ```
 
-   They can also be run automatically on every commit via [{code}`prek`][prek]
-   (recommended). To set this up, install {code}`prek`, e.g., via:
+   We recommend running these checks on every commit. Install [prek][prek] using
+   one of the following methods:
 
    ::::{tab-set}
 
    :::{tab-item} Linux and macOS
 
-   ```console
+   ```sh
    curl --proto '=https' --tlsv1.2 -LsSf https://github.com/j178/prek/releases/latest/download/prek-installer.sh | sh
    ```
 
@@ -239,15 +307,15 @@ guidelines and workflows, see {doc}`contributing`.
 
    :::{tab-item} Windows (PowerShell)
 
-   ```console
+   ```powershell
    powershell -ExecutionPolicy ByPass -c "irm https://github.com/j178/prek/releases/latest/download/prek-installer.ps1 | iex"
    ```
 
    :::
 
-   :::{tab-item} {code}`uv`
+   :::{tab-item} uv
 
-   ```console
+   ```sh
    uv tool install prek
    ```
 
@@ -257,7 +325,7 @@ guidelines and workflows, see {doc}`contributing`.
 
    Then run:
 
-   ```console
+   ```sh
    prek install
    ```
 

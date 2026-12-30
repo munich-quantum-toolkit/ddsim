@@ -52,6 +52,7 @@
       matchManagers: ["custom.regex"],
       matchFileNames: ["cmake/ExternalDependencies.cmake"],
       automerge: false,
+      commitMessagePrefix: "⬆\uFE0F\uD83C\uDFD7\uFE0F",
     },
     // GitHub Actions
     {
