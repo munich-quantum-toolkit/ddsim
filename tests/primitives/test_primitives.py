@@ -12,7 +12,7 @@ import numpy as np
 import pytest
 from qiskit import ClassicalRegister, QuantumCircuit, QuantumRegister
 from qiskit.circuit import Parameter
-from qiskit.primitives import BackendEstimatorV2, BackendSamplerV2
+from qiskit.primitives import BaseEstimatorV2, BaseSamplerV2
 from qiskit.primitives.containers import BindingsArray, EstimatorPub, ObservablesArray, SamplerPub
 
 from mqt.ddsim import SamplingSimulatorBackend
@@ -30,7 +30,7 @@ def test_sampler_broadcast_shots_and_registers() -> None:
     circuit.measure(1, left)
     parameters = np.array([[[0, 0], [0, np.pi]], [[np.pi, 0], [np.pi, np.pi]]])
     sampler = SamplingSimulatorBackend(num_qubits=circuit.num_qubits).sampler(default_shots=19, seed_simulator=71)
-    assert isinstance(sampler, BackendSamplerV2)
+    assert isinstance(sampler, BaseSamplerV2)
     result = sampler.run(
         [
             SamplerPub(circuit, BindingsArray({tuple(circuit.parameters): parameters}), shots=7),
@@ -69,7 +69,7 @@ def test_exact_estimator_and_sampled_factory() -> None:
     np.testing.assert_array_equal(result.data["stds"], np.zeros((2, 2)))
     assert result.metadata["method"] == "exact"
     assert result.metadata["target_precision"] == pytest.approx(0.2)
-    assert isinstance(SamplingSimulatorBackend(num_qubits=circuit.num_qubits).estimator(), BackendEstimatorV2)
+    assert isinstance(SamplingSimulatorBackend(num_qubits=circuit.num_qubits).estimator(), BaseEstimatorV2)
 
 
 def test_sampled_estimator_with_reset() -> None:

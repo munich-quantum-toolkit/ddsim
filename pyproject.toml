@@ -43,7 +43,7 @@ classifiers = [
   "Typing :: Typed",
 ]
 dependencies = [
-  "mqt-core[qiskit]>=4.2.1,<5",
+  "mqt-core[qiskit]~=4.3.0",
   "qiskit>=2.5,<3",
 ]
 

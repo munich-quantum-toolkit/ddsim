@@ -11,7 +11,7 @@ from __future__ import annotations
 import numpy as np
 import pytest
 from mqt.core.mlir import QCProgram
-from mqt.core.plugins.qiskit import UnsupportedOperationError
+from mqt.core.plugins.qiskit import TranslationError
 from qiskit import ClassicalRegister, QuantumCircuit, QuantumRegister, transpile
 from qiskit.circuit import Parameter
 from qiskit.quantum_info import Statevector
@@ -117,7 +117,7 @@ def test_composite_controlled_adjoint_compilation(compiler: str) -> None:
     circuit.append(preparation.to_gate().control().inverse(), [1, 0])
     circuit.measure(range(2), range(2))
     backend = SamplingSimulatorBackend(num_qubits=circuit.num_qubits)
-    with pytest.raises(UnsupportedOperationError, match="crotation_dg"):
+    with pytest.raises(TranslationError, match="Native import requires concrete gates"):
         backend.run(circuit, shots=4096)
     native = backend.compile(circuit) if compiler == "core" else transpile(circuit, backend, optimization_level=0)
     counts = backend.run(native, shots=4096, seed_simulator=71, max_workers=1).result().get_counts()
