@@ -6,6 +6,8 @@ of changes including minor and patch releases, please refer to the
 
 ## [Unreleased]
 
+## [3.0.0]
+
 ### MQT DDSIM 3
 
 MQT DDSIM 3 delegates simulation to MQT Core 4.3.x and ships as a pure Python
@@ -276,7 +278,8 @@ standard.
 
 <!-- Version links -->
 
-[unreleased]: https://github.com/munich-quantum-toolkit/ddsim/compare/v2.7.0...HEAD
+[unreleased]: https://github.com/munich-quantum-toolkit/ddsim/compare/v3.0.0...HEAD
+[3.0.0]: https://github.com/munich-quantum-toolkit/ddsim/compare/v2.7.0...v3.0.0
 [2.7.0]: https://github.com/munich-quantum-toolkit/ddsim/compare/v2.6.0...v2.7.0
 [2.6.0]: https://github.com/munich-quantum-toolkit/ddsim/compare/v2.5.0...v2.6.0
 [2.5.0]: https://github.com/munich-quantum-toolkit/ddsim/compare/v2.4.0...v2.5.0

@@ -13,7 +13,7 @@ requires = [ "uv-build>=0.14,<0.15" ]
 
 [project]
 name = "mqt-ddsim"
-version = "3.0.0.dev0"
+version = "3.0.0"
 import-names = [ "mqt.ddsim" ]
 import-namespaces = [ "mqt" ]
 description = "A quantum circuit simulator based on decision diagrams powered by MQT Core"
@@ -199,7 +199,6 @@ git-only = [
   "CHANGELOG.md",
   "UPGRADING.md",
   "uv.lock",
-  "sitecustomize.py",
 ]
 
 
@@ -269,11 +268,11 @@ disable_warnings = [
   "no-sysmon",
 ]
 core = "sysmon"
+patch = [ "subprocess" ]
 
 [tool.coverage.report]
 precision = 1
 exclude_also = [
-  '\.\.\.',
   "if TYPE_CHECKING:",
 ]
 skip_empty = true

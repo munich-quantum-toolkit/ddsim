@@ -113,7 +113,7 @@ repos:
           ]
         priority: 5
 
-  ## Format configuration files with prettier
+  ## Format configuration files with Prettier
   - repo: https://github.com/rbubley/mirrors-prettier
     rev: v3.10.3
     hooks:
@@ -138,7 +138,7 @@ repos:
       - id: pyproject-fmt
         priority: 5
 
-  ## Format and lint Python files with ruff
+  ## Format and lint Python files with Ruff
   - repo: https://github.com/astral-sh/ruff-pre-commit
     rev: v0.17.8
     hooks:
